@@ -26,12 +26,18 @@ VIDEOCHATGPT = {
     "data_path": "PATH_TO_VIDEOCHATGPT_DATA",
 }
 
+MY_GEMINI_DISTILL = {
+    "annotation_path": "PATH_TO_YOUR_GEMINI_DISTILL_ANNOTATION",
+    "data_path": "PATH_TO_YOUR_GEMINI_DISTILL_DATA",
+}
+
 data_dict = {
     "cambrian_737k": CAMBRIAN_737K,
     "cambrian_737k_pack": CAMBRIAN_737K_PACK,
     "mp_doc": MP_DOC,
     "clevr_mc": CLEVR_MC,
     "videochatgpt": VIDEOCHATGPT,
+    "my_gemini_distill": MY_GEMINI_DISTILL,
 }
 
 

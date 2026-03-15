@@ -1,0 +1,28 @@
+[
+  {
+    "image": "images/example_0001.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nDescribe this image in one factual paragraph."
+      },
+      {
+        "from": "gpt",
+        "value": "The image shows a person standing beside a bicycle on a city street, with several parked cars and storefronts visible in the background."
+      }
+    ]
+  },
+  {
+    "image": "images/example_0002.jpg",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nGenerate a concise product description based only on what is visible in the image."
+      },
+      {
+        "from": "gpt",
+        "value": "A white ceramic mug with a minimalist printed pattern and a rounded handle, presented on a plain tabletop."
+      }
+    ]
+  }
+]
